@@ -5,7 +5,7 @@
 <h1 align="center">nChat for Windows</h1>
 
 <p align="center">
-  Private chat, end-to-end encrypted.<br>
+  Private chat, end-to-end encrypted and post-quantum.<br>
   <a href="https://chat.nrose.io">chat.nrose.io</a>
 </p>
 
