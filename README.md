@@ -36,11 +36,13 @@ You can also run a newer installer from here yourself. It installs over the old 
 
 ## Check a download
 
-Each release's notes give its installer's SHA-256. To compare, in PowerShell:
+Each release's notes give its installer's SHA-256. To compare, in PowerShell, in the folder you downloaded it to:
 
 ```powershell
-Get-FileHash .\nChat-1.0.6-setup.exe -Algorithm SHA256
+Get-FileHash .\nChat-*-setup.exe -Algorithm SHA256
 ```
+
+It lists each nChat installer there with its SHA-256.
 
 ## Uninstall
 
