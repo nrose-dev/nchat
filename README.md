@@ -13,7 +13,7 @@
   <a href="https://github.com/nrose-dev/nchat/releases/latest"><b>Download the latest version</b></a>
 </p>
 
-This is where nChat for Windows is downloaded from. Each [release](https://github.com/nrose-dev/nchat/releases) holds its installer, for 64-bit Windows 10 or later: the latest, 1.0.8, is `nChat-1.0.8-setup.exe`. nChat on Android comes from Google Play, and on iPhone (soon) from the App Store.
+This is where nChat for Windows is downloaded from. Each [release](https://github.com/nrose-dev/nchat/releases) holds its installer, for 64-bit Windows 10 or later: the latest, 1.0.9, is `nChat-1.0.9-setup.exe`. nChat on Android comes from Google Play, and on iPhone (soon) from the App Store.
 
 ## Before you start
 
@@ -21,7 +21,7 @@ nChat on a computer is linked to your phone, so you need nChat on your phone fir
 
 ## Install
 
-1. Open the [latest release](https://github.com/nrose-dev/nchat/releases/latest) and download `nChat-1.0.8-setup.exe` under **Assets**.
+1. Open the [latest release](https://github.com/nrose-dev/nchat/releases/latest) and download `nChat-1.0.9-setup.exe` under **Assets**.
 2. Run it. It installs nChat for you only, without asking for administrator rights.
    Windows may say "Windows protected your PC", as the installer isn't code-signed yet: choose **More info**, then **Run anyway**.
 3. nChat opens on a QR code. On your phone, open nChat, tap **Profile**, then **Linked devices**, then **Link a device**, and point it at the code.
@@ -39,7 +39,7 @@ You can also run a newer installer from here yourself. It installs over the old 
 Each release's notes give its installer's SHA-256. To compare, in PowerShell, in the folder you downloaded it to:
 
 ```powershell
-Get-FileHash .\nChat-1.0.8-setup.exe -Algorithm SHA256
+Get-FileHash .\nChat-1.0.9-setup.exe -Algorithm SHA256
 ```
 
 ## Uninstall
